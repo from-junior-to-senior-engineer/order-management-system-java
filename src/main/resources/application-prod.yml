@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/orderdb
+    username: orderuser
+    password: orderpass
+
+  jpa:
+    show-sql: false
+
+logging:
+  level:
+    com.legacy: INFO
+    org.hibernate.SQL: WARN
+    org.springframework.web: WARN
