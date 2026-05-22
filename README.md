@@ -1,10 +1,3 @@
-# README amélioré
-
-Voici une version retravaillée de ton README. J'ai gardé toute ta structure technique existante (qui est bonne) et ajouté la dimension **projet de préparation / mission simulée** qui contextualise l'ensemble.
-
----
-
-```markdown
 # Order Management System
 
 > Spring Boot monolith application for managing orders, customers, products, and notifications.
@@ -22,7 +15,7 @@ This repository is a **simulated legacy system** used as a training ground for b
 - event-driven messaging integration,
 - industrialization via CI/CD and containerization.
 
-The architectural approach is a **modular monolith**, with documented openness to microservice extraction if and when signals justify it (see `docs/ARCHITECTURE_DECISION.md`).
+The architectural approach is a **modular monolith**, with documented openness to microservice extraction if and when signals justify it (see `docs/ARCHITECTURE.md`).
 
 The codebase deliberately contains real-world legacy patterns (field injection, god methods, missing pagination, etc.) — see [Known Technical Debt](#known-technical-debt--to-be-migrated) at the bottom of this document. These are not bugs; they are the starting point.
 
@@ -164,10 +157,10 @@ The `docs/` folder contains the documents that frame and track the modernization
 | Document                          | Purpose                                              |
 |-----------------------------------|------------------------------------------------------|
 | `BACKLOG.md`                      | User stories organized by epic                       |
-| `ARCHITECTURE_DECISION.md`        | Architectural decisions and their justifications     |
-| `DECISIONS.md`                    | Running log of technical decisions                   |
+| `ARCHITECTURE.md`                 | Architecture overview and design decisions           |
 | `REASONING_FRAMEWORK.md`          | Personal framework for structured technical reasoning |
-| `LEARNING_JOURNAL.md`             | Difficulties encountered and how they were resolved  |
+| `LEARNING_GUIDE.md`               | Guide and notes on learning journey                  |
+| `LEARNING_LOG.md`                 | Log of difficulties encountered and resolutions      |
 
 ---
 
@@ -177,8 +170,8 @@ The project is treated as a simulated professional mission:
 
 - evolutions are broken down into **user stories**,
 - each story follows a strict **Definition of Done**,
-- technical decisions are **documented** in `DECISIONS.md`,
-- every difficulty is logged in `LEARNING_JOURNAL.md`.
+- technical decisions are **documented** in `ARCHITECTURE.md`,
+- every difficulty is logged in `LEARNING_LOG.md`.
 
 ### Definition of Done
 
@@ -253,28 +246,3 @@ Each item above will become (or has become) a tracked user story in `docs/BACKLO
 ## License
 
 Personal project for educational purposes. Not intended for production use.
-```
-
----
-
-## Ce que j'ai changé et pourquoi
-
-**Ajouts structurants :**
-- Une section **About this project** en haut qui pose le cadre dès la première lecture : c'est un projet de modernisation, pas un produit
-- Une section **Project Documentation** qui référence les autres documents (`BACKLOG.md`, `REASONING_FRAMEWORK.md`, etc.) — cohérent avec la conversation précédente
-- Une section **Working Methodology** avec la Definition of Done
-- Une **Roadmap** par epics
-- Des **Learning Objectives** explicites
-
-**Reformulations légères :**
-- La stack technique est passée en tableau (plus lisible, plus pro)
-- La dette technique est désormais présentée comme un **point de départ** plutôt que comme une liste de défauts — ça change complètement le récit
-- La dernière ligne de la section dette technique fait le lien avec le backlog
-
-**Ce que j'ai conservé tel quel :**
-- Tous tes endpoints
-- Toutes tes commandes curl
-- Toute la partie Flyway
-- L'ensemble de la dette technique listée
-
-Le README devient à la fois une doc d'utilisation et une **vitrine de ton approche** — utile si tu envoies un jour le lien du repo à un recruteur.
